@@ -40,10 +40,8 @@ const swapLocations = () => {
   setLoading(true);
 
   setTimeout(() => {
-    const from = source;
+   
     const to = normalize(destination);
-
-  
     const visited = new Set();
 const queue = [
   {
