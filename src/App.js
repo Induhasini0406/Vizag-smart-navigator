@@ -49,7 +49,7 @@ const swapLocations = () => {
       normalize(route.to).includes(to)
     );
 
-    let results = directRoutes;
+  
     const visited = new Set();
 const queue = [
   {
