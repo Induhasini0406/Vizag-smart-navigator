@@ -44,11 +44,6 @@ const swapLocations = () => {
     const to = normalize(destination);
 
     const sourceData = busNetwork[from] || [];
-
-    const directRoutes = (Array.isArray(sourceData) ? sourceData : []).filter((route) =>
-      normalize(route.to).includes(to)
-    );
-
   
     const visited = new Set();
 const queue = [
