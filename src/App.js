@@ -43,7 +43,6 @@ const swapLocations = () => {
     const from = source;
     const to = normalize(destination);
 
-    const sourceData = busNetwork[from] || [];
   
     const visited = new Set();
 const queue = [
@@ -256,7 +255,7 @@ transition: "0.2s",
   boxSizing: "border-box"
 }}
       />
-      {destination &&filteredSourceSuggestions.length > 0 && (
+      {destination &&filteredDestinationSuggestions.length > 0 && (
   <div
   style={{
     background: "white",
